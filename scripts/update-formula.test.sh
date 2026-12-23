@@ -10,7 +10,7 @@ cp "$scripts/update-formula.sh" "$fixture/tap checkout/scripts/"
 cat >"$fixture/bin/curl" <<'EOF'
 #!/usr/bin/env bash
 set -euo pipefail
-[[ "$*" == '-fsSL https://github.com/flisk-sh/releases/releases/download/v1.2.3/checksums.txt' ]]
+[[ "$*" == '--proto =https -fsSL https://github.com/flisk-sh/releases/releases/download/v1.2.3/checksums.txt' ]]
 printf '%064d  %s\n' 1 flisk-darwin-arm64 2 flisk-darwin-amd64 \
   3 flisk-linux-arm64 4 flisk-linux-amd64 5 flisk-cli-engine.tar.gz
 EOF
