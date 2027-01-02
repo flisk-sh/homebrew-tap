@@ -2,34 +2,34 @@
 class Flisk < Formula
   desc "Run your whole app locally with one command"
   homepage "https://flisk.sh"
-  version "1.4.106"
+  version "1.4.107"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/flisk-sh/releases/releases/download/v1.4.106/flisk-darwin-arm64"
-      sha256 "002fcc7d2f490cb8834750820f44abbcca42156c0619cf508a1ab000dba9e68d"
+      url "https://github.com/flisk-sh/releases/releases/download/v1.4.107/flisk-darwin-arm64"
+      sha256 "6887033473e9f183423de143c6ea19b2263df86d460f87321f7844cb4abdbd87"
     end
     on_intel do
-      url "https://github.com/flisk-sh/releases/releases/download/v1.4.106/flisk-darwin-amd64"
-      sha256 "2add06e6f77623b93881d58486937bdc4af3307c778e6c94f7286daff2ad4906"
+      url "https://github.com/flisk-sh/releases/releases/download/v1.4.107/flisk-darwin-amd64"
+      sha256 "eb5edeb65186f2678161a5cea3b4e01d52e760f4877f1e6e21ba63c50d5536db"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/flisk-sh/releases/releases/download/v1.4.106/flisk-linux-arm64"
-      sha256 "d80ceae2f0acd21963fbefabd52bd36044fbc4398bcb1baae38f8985588cd805"
+      url "https://github.com/flisk-sh/releases/releases/download/v1.4.107/flisk-linux-arm64"
+      sha256 "a5d4ee86f091649a5f52f9754b631bcc99b411bf984fccc4c6b68fd38359973f"
     end
     on_intel do
-      url "https://github.com/flisk-sh/releases/releases/download/v1.4.106/flisk-linux-amd64"
-      sha256 "fccb9bc72278811eb567fe7a1109391b1605dd5f0ef066359d93bc3e1dfe906a"
+      url "https://github.com/flisk-sh/releases/releases/download/v1.4.107/flisk-linux-amd64"
+      sha256 "02272971f3c68bfb5bcb163a46f069eb0abdc9b3b0a4820c2be86cbc8cb89bad"
     end
   end
 
   resource "engine" do
-    url "https://github.com/flisk-sh/releases/releases/download/v1.4.106/flisk-cli-engine.tar.gz"
-    sha256 "0b45f4728800d075491716b7fc860b07a9930b48ca921cd6b99da5b888edfafc"
+    url "https://github.com/flisk-sh/releases/releases/download/v1.4.107/flisk-cli-engine.tar.gz"
+    sha256 "dc514309ba753ea014f8288ab4ca68cbc69ec65642b374102fdbc4aea085a06b"
   end
 
   # The binary carries its program after the executable, so it must not be stripped.
